@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173d2b">
+<title>SASTABANIYA.COM | होलसेल सामान</title>
+<style>
+:root{--green:#173d2b;--green2:#216343;--gold:#e7b85c;--cream:#fffaf0;--ink:#1d2922}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#f5f7f3}
+header{background:linear-gradient(135deg,#102b20,#236344);color:white;padding:30px 18px 34px;text-align:center}
+.logo{width:62px;height:62px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 12px;color:var(--gold);font-size:28px}
+h1{font-size:clamp(27px,6vw,42px);margin:4px 0}.tag{color:#e9f1e9;margin:8px 0 18px}
+.pill{display:inline-block;border:1px solid #c9dfcf;border-radius:30px;padding:7px 13px;font-size:13px}
+.wrap{max-width:980px;margin:auto;padding:22px 16px}
+.intro{text-align:center;padding:10px 0 22px}.intro h2{margin:0 0 8px;color:var(--green);font-size:25px}.intro p{margin:0;color:#58665d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.card{background:white;border:1px solid #e4eae3;border-radius:15px;padding:17px 13px;box-shadow:0 4px 14px #173d2b0b}
+.emoji{font-size:30px;margin-bottom:8px}.card h3{margin:0 0 5px;font-size:16px;color:var(--green)}.card p{margin:0;font-size:13px;color:#657168;line-height:1.5}
+.order{margin-top:24px;background:var(--cream);border:1px solid #f0e2c5;border-radius:18px;padding:20px}
+.order h2{margin:0 0 8px;color:var(--green)}.order p{color:#59645c;font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+input,textarea{width:100%;border:1px solid #cfd9d0;border-radius:10px;padding:12px;font:inherit;background:white}
+textarea{min-height:92px;resize:vertical}
+.btn{display:block;width:100%;margin-top:14px;padding:14px;border:0;border-radius:12px;background:#16834a;color:white;font-weight:700;font-size:16px;text-decoration:none;text-align:center;cursor:pointer}
+.contact{margin-top:18px;text-align:center;background:white;border-radius:15px;padding:17px}.contact strong{color:var(--green)}
+footer{text-align:center;color:#68736b;font-size:12px;padding:20px 12px}
+.small{font-size:12px;color:#78837b}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SB</div>
+  <h1>SASTABANIYA.COM</h1>
+  <div class="tag">आपकी अपनी दुकान • भरोसे का नाम</div>
+  <span class="pill">होलसेल सामान की ऑनलाइन जानकारी और ऑर्डर</span>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h2>हमारे प्रोडक्ट की श्रेणियाँ</h2>
+    <p>अपनी जरूरत का सामान चुनें और WhatsApp पर ऑर्डर भेजें।</p>
+  </section>
+  <section class="grid" aria-label="उत्पाद श्रेणियाँ">
+    <article class="card"><div class="emoji">🌶️</div><h3>मसाले</h3><p>Goldy Masala सहित विभिन्न मसाले</p></article>
+    <article class="card"><div class="emoji">🛒</div><h3>किराना सामान</h3><p>रोजमर्रा के किराना उत्पाद</p></article>
+    <article class="card"><div class="emoji">🍚</div><h3>अनाज एवं दालें</h3><p>थोक जरूरत के खाद्य उत्पाद</p></article>
+    <article class="card"><div class="emoji">🍪</div><h3>पैक्ड फूड</h3><p>पैकेट और डिब्बाबंद सामान</p></article>
+    <article class="card"><div class="emoji">🧴</div><h3>घरेलू उपयोग</h3><p>घर में इस्तेमाल होने वाले उत्पाद</p></article>
+    <article class="card"><div class="emoji">📦</div><h3>अन्य होलसेल प्रोडक्ट</h3><p>उपलब्धता और रेट के लिए संपर्क करें</p></article>
+  </section>
+  <section class="order">
+    <h2>WhatsApp पर ऑर्डर भेजें</h2>
+    <p>सामान का नाम और मात्रा लिखें। आपका संदेश सीधे SASTABANIYA.COM के WhatsApp पर खुलेगा।</p>
+    <form id="orderForm">
+      <label for="customer">आपका नाम</label>
+      <input id="customer" name="customer" placeholder="अपना नाम लिखें" required>
+      <label for="items">सामान और मात्रा</label>
+      <textarea id="items" name="items" placeholder="जैसे: Goldy मिर्च पाउडर – 10 पैकेट" required></textarea>
+      <label for="place">डिलीवरी का स्थान (वैकल्पिक)</label>
+      <input id="place" name="place" placeholder="गाँव / शहर">
+      <button class="btn" type="submit">WhatsApp पर ऑर्डर भेजें</button>
+    </form>
+  </section>
+  <section class="contact">
+    <div>📍 दुकान का पता: <strong>Bhonti</strong></div>
+    <div style="margin-top:8px">📞 WhatsApp: <strong>9616537237</strong></div>
+    <a class="btn" href="https://wa.me/919616537237?text=Namaste%20Shri%20Shiv%20Traders%2C%20mujhe%20samaan%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">दुकान से WhatsApp पर बात करें</a>
+  </section>
+</main>
+<footer>© SASTABANIYA.COM • सभी रेट और उपलब्धता की पुष्टि WhatsApp पर करें।</footer>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('customer').value.trim();
+ const items=document.getElementById('items').value.trim();
+ const place=document.getElementById('place').value.trim();
+ const msg=`नमस्ते SASTABANIYA.COM,%0Aमेरा नाम: ${encodeURIComponent(name)}%0Aऑर्डर: ${encodeURIComponent(items)}%0Aस्थान: ${encodeURIComponent(place||'नहीं बताया')}`;
+ window.open('https://wa.me/919616537237?text='+msg,'_blank','noopener');
+});
+</script>
+</body>
+</html>

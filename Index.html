@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SASTABANIYA.COM</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f7f1;color:#173b2d;font-family:Arial,sans-serif}
+header{background:linear-gradient(135deg,#004b35,#087a50);color:white;text-align:center;padding:35px 16px}
+.logo{border:3px solid #e8bd55;border-radius:50%;width:76px;height:76px;display:grid;place-items:center;margin:auto auto 14px;color:#e8bd55;font-size:30px}
+h1{margin:0 0 8px;font-size:30px}.tag{font-size:18px;margin:0}.pill{display:inline-block;border:1px solid #c5e0d0;border-radius:30px;padding:10px 16px;margin-top:20px}
+main{max-width:1050px;margin:auto;padding:25px 15px 35px}h2{text-align:center;color:#064b35;font-size:26px}.intro{text-align:center;color:#66736c;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:white;border:1px solid #dce7df;border-radius:17px;overflow:hidden;box-shadow:0 3px 12px #1231}
+.card img{width:100%;height:150px;object-fit:cover;display:block;background:#e8eee9}.info{padding:13px}.name{font-size:18px;font-weight:bold;margin:0 0 5px}.desc{font-size:13px;color:#6d7771;margin:0 0 9px}.price{font-size:19px;font-weight:bold;color:#087a50;margin:0 0 12px}
+.order{display:block;text-align:center;text-decoration:none;background:#07834d;color:white;padding:10px 5px;border-radius:9px;font-weight:bold;font-size:13px}
+.formbox,.contact{margin-top:25px;background:#fff9eb;border:1px solid #eee1bd;border-radius:18px;padding:20px}.formbox h2{text-align:left;margin-top:0}.formbox p{color:#66736c;line-height:1.5}
+label{display:block;font-weight:bold;margin:13px 0 6px}input,textarea{width:100%;padding:13px;border:1px solid #cfd8d1;border-radius:11px;font-size:16px}textarea{min-height:95px}
+button{width:100%;border:0;border-radius:11px;background:#07834d;color:white;padding:15px;font-size:17px;font-weight:bold;margin-top:15px}
+.contact{background:white;text-align:center;line-height:1.9}.contact a{display:block;background:#07834d;color:white;text-decoration:none;border-radius:10px;padding:12px;margin-top:10px;font-weight:bold}
+footer{text-align:center;color:#748078;padding:20px;font-size:13px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.card img{height:175px}}
+</style></head><body>
+<header><div class="logo">SB</div><h1>SASTABANIYA.COM</h1><p class="tag">आपकी अपनी दुकान • भरोसे का नाम</p><div class="pill">होलसेल सामान की जानकारी और WhatsApp ऑर्डर</div></header>
+<main><h2>हमारे प्रोडक्ट</h2><p class="intro">अपनी जरूरत का सामान चुनें और WhatsApp पर ऑर्डर भेजें।</p>
+<section class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1769259397222-33e425659c43?auto=format&fit=crop&w=900&q=80" alt="सफेद शक्कर"><div class="info"><p class="name">शक्कर</p><p class="desc">दानेदार सफेद शक्कर</p><p class="price">₹60 / kg</p><a class="order" href="https://wa.me/919616537237?text=Shakkar%20-%201%20kg%20order" target="_blank">WhatsApp पर ऑर्डर</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1568347355280-d33fdfd8a6a4?auto=format&fit=crop&w=900&q=80" alt="चावल"><div class="info"><p class="name">Tansen Rice</p><p class="desc">रोजमर्रा के उपयोग के लिए चावल</p><p class="price">₹70 / kg</p><a class="order" href="https://wa.me/919616537237?text=Tansen%20Rice%20-%201%20kg%20order" target="_blank">WhatsApp पर ऑर्डर</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1757801333068-d52a3e448cde?auto=format&fit=crop&w=900&q=80" alt="खाने का तेल"><div class="info"><p class="name">Mahakosh Oil</p><p class="desc">खाने का तेल</p><p class="price">₹155 / 1 लीटर</p><a class="order" href="https://wa.me/919616537237?text=Mahakosh%20Oil%20-%201%20Litre%20order" target="_blank">WhatsApp पर ऑर्डर</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1644432757699-bb5a01e8fb0e?auto=format&fit=crop&w=900&q=80" alt="चना"><div class="info"><p class="name">Chana Besan</p><p class="desc">चना बेसन</p><p class="price">₹50 / 500 ग्राम</p><a class="order" href="https://wa.me/919616537237?text=Chana%20Besan%20-%20500%20gram%20order" target="_blank">WhatsApp पर ऑर्डर</a></div></article>
+</section>
+<section class="formbox"><h2>WhatsApp पर ऑर्डर भेजें</h2><p>अपना नाम और सामान की मात्रा लिखें। संदेश सीधे दुकान के WhatsApp पर खुलेगा।</p>
+<label for="customer">आपका नाम</label><input id="customer" placeholder="अपना नाम लिखें">
+<label for="items">सामान और मात्रा</label><textarea id="items" placeholder="जैसे: शक्कर – 10 kg&#10;Tansen Rice – 5 kg"></textarea>
+<label for="place">डिलीवरी का स्थान (वैकल्पिक)</label><input id="place" placeholder="गाँव / शहर">
+<button onclick="sendOrder()">WhatsApp पर ऑर्डर भेजें</button></section>
+<section class="contact">📍 दुकान का पता: <b>Bhonti</b><br>📞 WhatsApp: <b>9616537237</b><a href="https://wa.me/919616537237" target="_blank">दुकान से WhatsApp पर बात करें</a></section>
+</main><footer>© SASTABANIYA.COM • सभी रेट और उपलब्धता की पुष्टि WhatsApp पर करें।</footer>
+<script>
+function sendOrder(){const n=document.getElementById('customer').value.trim(),i=document.getElementById('items').value.trim(),p=document.getElementById('place').value.trim();if(!n||!i){alert('कृपया अपना नाम और सामान की मात्रा लिखें।');return;}const m=`नमस्ते, मुझे ऑर्डर देना है।\nनाम: ${n}\nसामान: ${i}\nडिलीवरी स्थान: ${p||'नहीं बताया'}`;window.open('https://wa.me/919616537237?text='+encodeURIComponent(m),'_blank');}
+</script></body></html>
